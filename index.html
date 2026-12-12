@@ -1,0 +1,441 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Личное портфолио Тимура - Frontend Developer">
+    <title>Timur | Personal Portfolio</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animations.css">
+
+    <script type="module" src="js/main.js"></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header" id="header">
+        <div class="container header-container">
+
+            <a href="#home" class="logo">
+                Timur<span>.</span>
+            </a>
+
+            <nav class="navigation" id="navigation" aria-label="Основная навигация">
+                <ul class="nav-list">
+                    <li><a href="#home">Главная</a></li>
+                    <li><a href="#about">Обо мне</a></li>
+                    <li><a href="#skills">Навыки</a></li>
+                    <li><a href="#education">Образование</a></li>
+                    <li><a href="#portfolio">Проекты</a></li>
+                    <li><a href="#contact">Контакты</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+
+                <button class="theme-toggle" id="theme-toggle"
+                    type="button" aria-label="Переключить тему">
+                    ☀
+                </button>
+
+                <button class="burger-menu" id="burger-menu"
+                    type="button" aria-label="Открыть меню"
+                    aria-expanded="false" aria-controls="navigation">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+            </div>
+        </div>
+    </header>
+
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero" id="home">
+            <div class="container hero-container">
+
+                <div class="hero-content">
+                    <p class="hero-subtitle">Привет, Я</p>
+
+                    <h1>
+                        Тимур <span>Муладжанов</span>
+                    </h1>
+
+                    <h2>Frontend Developer</h2>
+
+                    <p class="hero-description">
+                        Я начинающий веб-разработчик, который изучает
+                        создание современных сайтов и веб-приложений.
+                        Постоянно развиваю свои навыки и работаю над
+                        новыми проектами.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#portfolio" class="btn btn-primary">
+                            Мои проекты
+                        </a>
+
+                        <a href="#contact" class="btn btn-outline">
+                            Связаться со мной
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-image">
+                    <img src="assets/images/avatar.png"
+                        alt="Фотография Тимура">
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ABOUT ME -->
+        <section class="about section" id="about">
+            <div class="container">
+
+                <h2 class="section-title">Обо <span>мне</span></h2>
+
+                <div class="about-content">
+                    <p>
+                        Меня зовут Тимур. Я интересуюсь информационными
+                        технологиями и веб-разработкой.
+                        Сейчас изучаю HTML, CSS и JavaScript,
+                        создаю собственные проекты и совершенствую
+                        навыки программирования.
+                    </p>
+
+                    <div class="about-info">
+                        <p><strong>Имя:</strong> Тимур Муладжанов</p>
+                        <p><strong>Специальность:</strong> Программная инженерия</p>
+                        <p><strong>Направление:</strong> Frontend Development</p>
+                        <p><strong>Город:</strong> Бишкек</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- SKILLS -->
+        <section class="skills section" id="skills">
+            <div class="container">
+
+                <h2 class="section-title">Мои <span>навыки</span></h2>
+
+                <p class="section-description">
+                    Технологии, которые я изучаю и использую.
+                </p>
+
+                <div class="skills-list" id="skills-list">
+                    <!-- Карточки навыков создаются через JavaScript -->
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- EDUCATION -->
+        <section class="education section" id="education">
+            <div class="container">
+
+                <h2 class="section-title">Моё <span>образование</span></h2>
+
+                <div class="education-content">
+                    <article class="education-card">
+                        <h3>Программная инженерия</h3>
+                        <p>Обучение в сфере информационных технологий.</p>
+                        <span>Образование</span>
+                    </article>
+
+                    <article class="education-card">
+                        <h3>Самостоятельное обучение</h3>
+                        <p>Изучение HTML, CSS, JavaScript и Git.</p>
+                        <span>Дополнительное обучение</span>
+                    </article>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- SERVICES -->
+        <section class="services section" id="services">
+            <div class="container">
+
+                <h2 class="section-title">Мои <span>услуги</span></h2>
+
+                <div class="services-list" id="services-list">
+                    <!-- Карточки услуг создаются через JavaScript -->
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- PORTFOLIO -->
+        <section class="portfolio section" id="portfolio">
+            <div class="container">
+
+                <h2 class="section-title">Мои <span>проекты</span></h2>
+
+                <div class="portfolio-controls">
+
+                    <input type="search" id="project-search"
+                        placeholder="Поиск проектов..."
+                        aria-label="Поиск проектов">
+
+                    <select id="category-filter" aria-label="Категория проекта">
+                        <option value="all">Все категории</option>
+                        <option value="web">Веб-сайты</option>
+                        <option value="app">Приложения</option>
+                        <option value="other">Другие проекты</option>
+                    </select>
+
+                    <select id="technology-filter" aria-label="Технология">
+                        <option value="all">Все технологии</option>
+                    </select>
+
+                    <select id="project-sort" aria-label="Сортировка проектов">
+                        <option value="default">По умолчанию</option>
+                        <option value="az">Название A–Z</option>
+                        <option value="za">Название Z–A</option>
+                        <option value="rating">По рейтингу</option>
+                        <option value="year">По году</option>
+                    </select>
+
+                    <button type="button" id="reset-filters">
+                        Сбросить фильтры
+                    </button>
+
+                </div>
+
+                <div class="portfolio-stats" id="portfolio-stats">
+                    Всего: 0 | Найдено: 0 | Показано: 0
+                </div>
+
+                <div class="portfolio-list" id="portfolio-list">
+                    <!-- Проекты загружаются через JavaScript -->
+                </div>
+
+                <p class="empty-state" id="empty-state" hidden>
+                    Проекты не найдены.
+                </p>
+
+                <button class="btn btn-primary" id="show-more" type="button">
+                    Показать ещё
+                </button>
+
+            </div>
+        </section>
+
+
+        <!-- EXPERIENCE -->
+        <section class="experience section" id="experience">
+            <div class="container">
+
+                <h2 class="section-title">Мой <span>опыт</span></h2>
+
+                <div class="experience-content">
+                    <article class="experience-card">
+                        <h3>Учебные проекты</h3>
+                        <p>
+                            Разработка веб-сайтов с использованием
+                            HTML, CSS и JavaScript.
+                        </p>
+                    </article>
+
+                    <article class="experience-card">
+                        <h3>Git и GitHub</h3>
+                        <p>
+                            Работа с репозиториями, коммитами
+                            и системой контроля версий.
+                        </p>
+                    </article>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- TESTIMONIALS -->
+        <section class="testimonials section" id="testimonials">
+            <div class="container">
+
+                <h2 class="section-title">Отзывы <span>обо мне</span></h2>
+
+                <div class="testimonial-slider">
+
+                    <div class="testimonial-content" id="testimonial-content">
+                        <!-- Отзывы загружаются через JavaScript -->
+                    </div>
+
+                    <div class="slider-controls">
+                        <button type="button" id="prev-review"
+                            aria-label="Предыдущий отзыв">
+                            ←
+                        </button>
+
+                        <span id="review-counter">1 / 5</span>
+
+                        <button type="button" id="next-review"
+                            aria-label="Следующий отзыв">
+                            →
+                        </button>
+                    </div>
+
+                    <div class="slider-dots" id="slider-dots"></div>
+
+                </div>
+
+                <p class="demo-note">
+                    Отзывы на сайте являются демонстрационными.
+                </p>
+
+            </div>
+        </section>
+
+
+        <!-- FAQ -->
+        <section class="faq section" id="faq">
+            <div class="container">
+
+                <h2 class="section-title">Частые <span>вопросы</span></h2>
+
+                <div class="faq-list" id="faq-list">
+                    <!-- Вопросы и ответы загружаются через JavaScript -->
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- CONTACT -->
+        <section class="contact section" id="contact">
+            <div class="container">
+
+                <h2 class="section-title">Связаться <span>со мной</span></h2>
+
+                <p class="section-description">
+                    Если у вас есть вопросы или предложения,
+                    заполните форму ниже.
+                </p>
+
+                <form class="contact-form" id="contact-form" novalidate>
+
+                    <div class="form-group">
+                        <label for="contact-name">Ваше имя</label>
+                        <input type="text" id="contact-name"
+                            name="name" placeholder="Введите имя">
+                        <small class="error-message" id="name-error"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contact-email">Email</label>
+                        <input type="email" id="contact-email"
+                            name="email" placeholder="example@mail.com">
+                        <small class="error-message" id="email-error"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contact-phone">Телефон</label>
+                        <input type="tel" id="contact-phone"
+                            name="phone" placeholder="+996 XXX XXX XXX">
+                        <small class="error-message" id="phone-error"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contact-service">Выберите услугу</label>
+                        <select id="contact-service" name="service" required>
+                            <option value="">Выберите услугу</option>
+                        </select>
+                        <small class="error-message" id="service-error"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contact-message">Сообщение</label>
+                        <textarea id="contact-message" name="message"
+                            rows="5" maxlength="500"
+                            placeholder="Введите сообщение..."></textarea>
+
+                        <div class="message-counter" id="message-counter">
+                            0 / 500
+                        </div>
+
+                        <small class="error-message" id="message-error"></small>
+                    </div>
+
+                    <div class="form-checkbox">
+                        <input type="checkbox" id="contact-agreement"
+                            name="agreement">
+                        <label for="contact-agreement">
+                            Я согласен на обработку данных.
+                        </label>
+                    </div>
+
+                    <small class="error-message" id="agreement-error"></small>
+
+                    <button type="submit" class="btn btn-primary">
+                        Отправить сообщение
+                    </button>
+
+                    <div class="form-result" id="form-result"
+                        role="status" aria-live="polite"></div>
+
+                </form>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-container">
+
+            <a href="#home" class="logo">
+                Timur<span>.</span>
+            </a>
+
+            <p>© 2026 Timur. Все права защищены.</p>
+
+            <div class="social-links">
+                <a href="https://github.com/Antonio-cdvg"
+                    target="_blank" rel="noopener noreferrer">
+                    GitHub
+                </a>
+            </div>
+
+            <a href="#home" class="back-to-top" aria-label="Наверх">
+                ↑
+            </a>
+
+        </div>
+    </footer>
+
+
+    <!-- PROJECT MODAL -->
+    <dialog class="project-modal" id="project-modal"
+        aria-labelledby="modal-title">
+
+        <button type="button" class="modal-close"
+            id="modal-close" aria-label="Закрыть окно">
+            ×
+        </button>
+
+        <div class="modal-content" id="modal-content">
+            <h2 id="modal-title">Информация о проекте</h2>
+        </div>
+
+    </dialog>
+
+</body>
+</html>

@@ -11,3 +11,6 @@ My personal portfolio website.
 ## Author
 
 Timur
+## css/style.css
+Внес некоторые изменения
+Добавил header hero м общие настройки

@@ -1,0 +1,151 @@
+
+/* ПЛАНШЕТЫ */
+
+@media (max-width: 1024px) {
+
+    section {
+        padding: 80px 5%;
+    }
+
+    .hero-content h1 {
+        font-size: 42px;
+    }
+
+    .hero-image img {
+        width: 360px;
+        height: 360px;
+    }
+
+    #skills-list,
+    #services-list,
+    #portfolio-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .nav-list {
+        gap: 15px;
+    }
+}
+
+/* ТЕЛЕФОНЫ */
+
+@media (max-width: 768px) {
+
+    section {
+        padding: 65px 5%;
+    }
+
+    .header-container {
+        padding: 15px 5%;
+    }
+
+    .burger-menu {
+        display: block;
+    }
+
+    .nav-list {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+
+        flex-direction: column;
+        gap: 20px;
+
+        padding: 25px;
+        background-color: var(--card-color);
+        border-bottom: 1px solid var(--border-color);
+    }
+
+    .nav-list.active {
+        display: flex;
+    }
+
+    .hero {
+        min-height: auto;
+        padding-top: 60px;
+        padding-bottom: 60px;
+    }
+
+    .hero-container {
+        flex-direction: column-reverse;
+        text-align: center;
+        gap: 35px;
+    }
+
+    .hero-content h1 {
+        font-size: 34px;
+    }
+
+    .hero-content h2 {
+        font-size: 22px;
+    }
+
+    .hero-content p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-image img {
+        width: 280px;
+        height: 280px;
+    }
+
+    #skills-list,
+    #services-list,
+    #portfolio-list {
+        grid-template-columns: 1fr;
+    }
+
+    .section-title {
+        font-size: 29px;
+    }
+
+    #contact-form {
+        padding: 22px;
+    }
+}
+
+/* МАЛЕНЬКИЕ ТЕЛЕФОНЫ */
+
+@media (max-width: 480px) {
+
+    .logo {
+        font-size: 20px;
+    }
+
+    .hero-content h1 {
+        font-size: 29px;
+    }
+
+    .hero-image img {
+        width: 230px;
+        height: 230px;
+    }
+
+    .section-title {
+        font-size: 25px;
+    }
+
+    .card {
+        padding: 20px;
+    }
+
+    .portfolio-controls {
+        flex-direction: column;
+    }
+
+    .portfolio-controls input,
+    .portfolio-controls select {
+        width: 100%;
+    }
+
+    .btn {
+        padding: 11px 20px;
+    }
+}
